@@ -1,0 +1,17 @@
+name: AmethystPickaxe
+version: 1.0.0
+main: com.zentira.amethystpickaxe.Main
+author: EnderDevelopment
+description: A custom pickaxe with special abilities
+authors: [EnderDevelopment]
+api-version: "1.21"
+commands:
+  amethystkazma:
+    description: Gives a custom Amethyst Pickaxe to the player.
+    usage: /amethystkazma [player]
+    permission: amethystpickaxe.give
+    permission-message: You do not have permission to use this command.
+permissions:
+  amethystpickaxe.give:
+    description: Allows giving the custom Amethyst Pickaxe.
+    default: op
